@@ -17,7 +17,7 @@
           JA<span class="text-neon-pink">.</span>
         </span>
         <p class="text-gray-500 text-sm mt-1">
-          © {currentYear} Joey Alvizo. All rights reserved.
+          © {currentYear} Joey Alvizo LLC. All rights reserved.
         </p>
       </div>
 
