@@ -70,7 +70,7 @@
         <p class="text-gray-300 text-lg leading-relaxed">
           I'm <span class="text-white font-semibold">Joey Alvizo</span>, a
           software engineer based in
-          <span class="text-neon-blue">Central Texas</span> with over a decade
+          central texas with over a decade
           of experience building and modernizing enterprise software. I've had
           the privilege of working at companies like
           <span class="text-neon-pink font-semibold">Microsoft</span>,
