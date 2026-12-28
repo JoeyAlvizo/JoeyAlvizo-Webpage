@@ -99,6 +99,14 @@
           <span class="text-white font-medium">C# .NET Core Certificate</span> from
           the University of Washington.
         </p>
+        <p class="text-gray-300 text-lg leading-relaxed">
+          Want to get in touch? Email me at
+          <a
+            href="mailto:contact@joeyalvizo.com"
+            class="text-neon-blue font-semibold underline underline-offset-4 decoration-neon-blue/40 hover:text-neon-pink hover:decoration-neon-pink transition-colors"
+            >contact@joeyalvizo.com</a
+          >.
+        </p>
       </div>
 
       <!-- Tech Stack Cloud -->
