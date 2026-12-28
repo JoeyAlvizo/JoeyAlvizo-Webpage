@@ -100,10 +100,9 @@ body {
   border-radius: inherit;
   padding: 1.5px;
   background: linear-gradient(135deg, var(--color-neon-pink), var(--color-electric-purple), var(--color-neon-blue));
-  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  mask-composite: exclude;
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
+  /* Keep the composite inside the shorthand: as a separate property, the
+     production CSS minifier reorders it before `mask`, which resets it. */
+  mask: linear-gradient(#fff 0 0) content-box exclude, linear-gradient(#fff 0 0);
   pointer-events: none;
 }
 
