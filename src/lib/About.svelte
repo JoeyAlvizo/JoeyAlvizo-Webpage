@@ -2,66 +2,6 @@
   let visible = $state(false);
   let sectionEl = $state<HTMLElement | undefined>(undefined);
 
-  const experience = [
-    {
-      company: "Bexar County Sheriff's Office",
-      role: "Lead Software Engineer",
-      period: "April 2026 – Present",
-      location: "San Antonio, TX",
-      highlights: [
-        "Modernized legacy apps from Java 1.7/Tomcat 8 to Java 25/Tomcat 11",
-        "Refactored monolithic servlets into modular Spring Boot architectures",
-        "Replaced jQuery interfaces with reactive Svelte 5 front-ends",
-        "Managed zero-downtime migration of app servers and live MySQL databases",
-      ],
-    },
-    {
-      company: "Tradester",
-      role: "Full-Stack Software Engineer",
-      period: "June 2025 - September 2025",
-      location: "Austin, TX",
-      highlights: [
-        "Built full-stack web application with Convex BaaS and AWS",
-        "Developed UI for customers and support using Svelte 5",
-        "Integrated third-party services into internal billing workflows",
-      ],
-    },
-    {
-      company: "Microsoft",
-      role: "Software Engineer - OneDrive & SharePoint",
-      period: "May 2020 - December 2024",
-      location: "San Antonio, TX",
-      highlights: [
-        "Contributed to SharePoint backend services at massive scale with C# and C++",
-        "Improved SharePoint service availability from 99.999% to 99.9999%",
-        "Built an internal LLM-powered tool within Microsoft Teams",
-        "Served as founding Scrum Master driving agile delivery",
-      ],
-    },
-    {
-      company: "IBM",
-      role: "Cloud Software Engineer II - IBM Cloud Storage",
-      period: "July 2015 - November 2019",
-      location: "Austin, TX",
-      highlights: [
-        "Designed snapshots feature for Block storage for 1,000+ enterprise customers",
-        "Engineered cloud storage solutions for the IaaS platform with PHP",
-        "Found and resolved a high-impact security issue with iSCSI connections",
-      ],
-    },
-    {
-      company: "PIC Business Systems",
-      role: "Software Engineer - e-PIC",
-      period: "October 2014 - April 2015",
-      location: "San Antonio, TX",
-      highlights: [
-        "Developed a fully integrated ERP for manufacturing, fabrication, and distribution",
-        "Redesigned a C-based application into a modern web app with PHP, JavaScript, and MySQL",
-        "Refactored legacy PHP codebase from functional to object-oriented paradigm",
-      ],
-    },
-  ];
-
   const techStack = [
     "Java",
     "Spring Boot",
@@ -120,7 +60,7 @@
     </div>
 
     <!-- Intro -->
-    <div class="grid lg:grid-cols-5 gap-12 mb-20">
+    <div class="grid lg:grid-cols-5 gap-12">
       <div
         class="lg:col-span-3 space-y-6 {visible
           ? 'animate-slide-up'
@@ -187,71 +127,6 @@
             {/each}
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Experience Timeline -->
-    <div
-      class={visible ? "animate-slide-up" : "opacity-0"}
-      style="animation-delay: 0.4s;"
-    >
-      <h3
-        class="font-display text-sm uppercase tracking-widest text-neon-pink mb-10 text-center"
-      >
-        Experience
-      </h3>
-      <div class="relative max-w-4xl mx-auto">
-        <!-- Timeline Line -->
-        <div
-          class="absolute left-4 sm:left-1/2 sm:-translate-x-px top-0 bottom-0 w-0.5 bg-gradient-to-b from-neon-pink via-electric-purple to-neon-blue opacity-30"
-        ></div>
-
-        {#each experience as exp, i}
-          <div
-            class="relative flex flex-col sm:flex-row gap-4 sm:gap-8 mb-12 {i %
-              2 ===
-            0
-              ? 'sm:flex-row-reverse'
-              : ''}"
-          >
-            <!-- Dot -->
-            <div
-              class="absolute left-4 sm:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-gradient-to-r from-neon-pink to-neon-blue shadow-[0_0_12px_rgba(255,45,149,0.5)] z-10 mt-1.5"
-            ></div>
-
-            <!-- Content -->
-            <div
-              class="ml-10 sm:ml-0 sm:w-[calc(50%-2rem)] {i % 2 === 0
-                ? 'sm:text-right'
-                : ''}"
-            >
-              <div
-                class="gradient-border bg-dark-card p-5 rounded-2xl hover:bg-dark-surface transition-colors duration-300"
-              >
-                <p
-                  class="font-display text-xs uppercase tracking-widest text-neon-blue mb-1"
-                >
-                  {exp.period}
-                </p>
-                <h4 class="font-body font-semibold text-white text-lg">
-                  {exp.company}
-                </h4>
-                <p class="font-body text-neon-pink text-sm mb-1">{exp.role}</p>
-                <p class="font-body text-gray-500 text-xs mb-3">
-                  {exp.location}
-                </p>
-                <ul class="space-y-1.5 {i % 2 === 0 ? 'sm:text-left' : ''}">
-                  {#each exp.highlights as h}
-                    <li class="text-gray-400 text-sm flex gap-2">
-                      <span class="text-neon-pink mt-1 shrink-0">▸</span>
-                      <span>{h}</span>
-                    </li>
-                  {/each}
-                </ul>
-              </div>
-            </div>
-          </div>
-        {/each}
       </div>
     </div>
   </div>
