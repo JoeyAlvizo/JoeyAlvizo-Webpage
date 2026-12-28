@@ -7,7 +7,6 @@
     { id: 'about', label: 'About' },
     { id: 'services', label: 'Services' },
     { id: 'hobbies', label: 'Hobbies' },
-    { id: 'contact', label: 'Contact' },
   ];
 
   function handleScroll() {

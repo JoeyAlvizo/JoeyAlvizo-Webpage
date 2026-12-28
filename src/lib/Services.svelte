@@ -94,15 +94,6 @@
               </li>
             {/each}
           </ul>
-
-          <!-- CTA -->
-          <a
-            href="#contact"
-            class="inline-flex items-center gap-2 mt-8 text-sm font-semibold text-{service.glowColor} hover:underline underline-offset-4 transition-all duration-300 group-hover:gap-3"
-          >
-            Let's Talk
-            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </a>
         </div>
       {/each}
     </div>

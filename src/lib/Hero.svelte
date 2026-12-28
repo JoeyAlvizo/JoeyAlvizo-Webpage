@@ -76,12 +76,6 @@
         ></span>
         <span class="relative text-white">View Services</span>
       </a>
-      <a
-        href="#contact"
-        class="inline-flex items-center justify-center px-8 py-3 rounded-full font-body font-semibold text-sm uppercase tracking-wider border border-neon-blue/50 text-neon-blue hover:bg-neon-blue/10 hover:border-neon-blue transition-all duration-300"
-      >
-        Get In Touch
-      </a>
     </div>
 
     <!-- Decorative bottom bar -->
