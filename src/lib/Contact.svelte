@@ -148,7 +148,6 @@
         {#if submitted}
           <!-- Success State -->
           <div class="text-center py-12 animate-slide-up">
-            <div class="text-6xl mb-4">✨</div>
             <h3 class="font-display text-2xl font-bold text-white mb-2">Message Sent!</h3>
             <p class="text-gray-400">Thanks for reaching out. I'll get back to you soon.</p>
             <div class="mt-6 mx-auto w-16 h-0.5 bg-gradient-to-r from-neon-pink to-neon-blue rounded-full animate-pulse-glow"></div>

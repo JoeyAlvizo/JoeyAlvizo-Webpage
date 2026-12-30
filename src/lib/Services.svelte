@@ -15,7 +15,6 @@
         'CI/CD pipeline setup',
         'Zero-downtime deployment strategies',
       ],
-      icon: '⚡',
       gradient: 'from-neon-pink to-electric-purple',
       glowColor: 'neon-pink',
     },
@@ -31,7 +30,6 @@
         'Spring Boot / Java backends',
         'Cloud deployment (AWS / Azure)',
       ],
-      icon: '🚀',
       gradient: 'from-neon-blue to-electric-purple',
       glowColor: 'neon-blue',
     },
@@ -71,9 +69,6 @@
           class="group gradient-border bg-dark-card rounded-2xl p-8 hover:bg-dark-surface transition-all duration-500 hover:-translate-y-2 {visible ? 'animate-slide-up' : 'opacity-0'}"
           style="animation-delay: {i * 0.2 + 0.2}s;"
         >
-          <!-- Icon -->
-          <div class="text-4xl mb-4 group-hover:scale-110 transition-transform duration-300">{service.icon}</div>
-
           <!-- Title -->
           <h3 class="font-display text-xl font-bold text-white mb-1 group-hover:text-{service.glowColor} transition-colors duration-300">
             {service.title}

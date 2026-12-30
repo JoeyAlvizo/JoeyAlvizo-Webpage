@@ -33,13 +33,11 @@
   const hobbies = [
     {
       title: 'Ham Radio',
-      icon: '📡',
       description: 'I enjoy tinkering with my ham radio setup — from building antennas to making contacts across the globe. There\'s something uniquely satisfying about communicating through radio waves you\'ve engineered yourself.',
       color: 'neon-blue',
     },
     {
       title: 'Bachata & Salsa Dancing',
-      icon: '💃',
       description: 'When I\'m not coding, you can find me on the dance floor. Bachata and Salsa are my go-to styles — the rhythm, the connection, and the energy of social dancing keep me inspired and balanced.',
       color: 'neon-pink',
     },
@@ -98,12 +96,9 @@
 
     <!-- Drone Photography -->
     <div class="mb-20 {visible ? 'animate-slide-up' : 'opacity-0'}" style="animation-delay: 0.1s;">
-      <div class="flex items-center gap-3 mb-8">
-        <span class="text-3xl">🛸</span>
-        <div>
-          <h3 class="font-display text-2xl font-bold text-white">Drone Photography</h3>
-          <p class="text-gray-400 text-sm">Capturing the world from above</p>
-        </div>
+      <div class="mb-8">
+        <h3 class="font-display text-2xl font-bold text-white">Drone Photography</h3>
+        <p class="text-gray-400 text-sm">Capturing the world from above</p>
       </div>
 
       <!-- Photo Gallery Grid -->
@@ -122,7 +117,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-dark-base/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div class="absolute bottom-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               <span class="bg-dark-base/80 backdrop-blur-sm text-neon-blue text-xs px-2 py-1 rounded-full border border-neon-blue/30">
-                ↗ View
+                View
               </span>
             </div>
           </button>
@@ -134,10 +129,7 @@
     <div class="grid sm:grid-cols-2 gap-8 max-w-4xl mx-auto {visible ? 'animate-slide-up' : 'opacity-0'}" style="animation-delay: 0.3s;">
       {#each hobbies as hobby}
         <div class="gradient-border bg-dark-card rounded-2xl p-6 hover:bg-dark-surface transition-colors duration-300 group">
-          <div class="flex items-center gap-3 mb-4">
-            <span class="text-3xl group-hover:scale-110 transition-transform duration-300">{hobby.icon}</span>
-            <h3 class="font-display text-lg font-bold text-{hobby.color}">{hobby.title}</h3>
-          </div>
+          <h3 class="font-display text-lg font-bold text-{hobby.color} mb-4">{hobby.title}</h3>
           <p class="text-gray-400 text-sm leading-relaxed">{hobby.description}</p>
         </div>
       {/each}
