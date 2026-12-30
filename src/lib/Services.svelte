@@ -6,7 +6,7 @@
     {
       title: 'Legacy Java Modernization',
       subtitle: 'Servlet → Spring Boot',
-      description: 'I specialize in upgrading aging Java Servlet applications to modern Spring Boot architectures. From refactoring monolithic codebases to implementing RESTful APIs, I handle the entire migration — so your team can focus on building new features instead of fighting legacy code.',
+      description: 'I specialize in upgrading aging Java Servlet applications to modern Spring Boot architectures. From refactoring monolithic codebases to implementing RESTful APIs, I handle the entire migration, so your team can focus on building new features instead of fighting legacy code.',
       features: [
         'Java Servlet to Spring Boot migration',
         'Tomcat / server upgrades',
@@ -21,7 +21,7 @@
     {
       title: 'Custom Business Applications',
       subtitle: 'Internal Tools & Process Automation',
-      description: 'I build brand-new applications tailored to your business\'s internal processes. Whether it\'s automating workflows, creating dashboards, or building full-stack tools — I deliver clean, maintainable software that solves real problems.',
+      description: 'I build brand-new applications tailored to your business\'s internal processes. Whether it\'s automating workflows, creating dashboards, or building full-stack tools, I deliver clean, maintainable software that solves real problems.',
       features: [
         'Full-stack web applications',
         'Internal process automation',

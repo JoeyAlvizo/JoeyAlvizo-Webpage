@@ -33,12 +33,12 @@
   const hobbies = [
     {
       title: 'Ham Radio',
-      description: 'I enjoy tinkering with my ham radio setup — from building antennas to making contacts across the globe. There\'s something uniquely satisfying about communicating through radio waves you\'ve engineered yourself.',
+      description: 'I enjoy tinkering with my ham radio setup, from building antennas to making contacts across the globe. There\'s something uniquely satisfying about communicating through radio waves you\'ve engineered yourself.',
       color: 'neon-blue',
     },
     {
       title: 'Bachata & Salsa Dancing',
-      description: 'When I\'m not coding, you can find me on the dance floor. Bachata and Salsa are my go-to styles — the rhythm, the connection, and the energy of social dancing keep me inspired and balanced.',
+      description: 'When I\'m not coding, you can find me on the dance floor. Bachata and Salsa are my go to styles. The rhythm, the connection, and the energy of social dancing keep me inspired and balanced.',
       color: 'neon-pink',
     },
   ];
