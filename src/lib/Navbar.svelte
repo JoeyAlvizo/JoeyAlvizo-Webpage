@@ -6,6 +6,7 @@
   const links = [
     { id: 'about', label: 'About' },
     { id: 'services', label: 'Services' },
+    { id: 'apps', label: 'Apps' },
     { id: 'hobbies', label: 'Hobbies' },
   ];
 
@@ -29,7 +30,12 @@
   function scrollTo(id: string) {
     mobileOpen = false;
     const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      // Not on the home page, so go there first
+      window.location.href = id === 'hero' ? '/' : `/#${id}`;
+    }
   }
 
   $effect(() => {

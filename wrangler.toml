@@ -4,3 +4,5 @@ compatibility_date = "2026-08-14"
 # Static site: Cloudflare Workers serves the Vite build output
 [assets]
 directory = "./dist"
+# Serve index.html for page URLs like /App/Glance; App.svelte picks the page
+not_found_handling = "single-page-application"
